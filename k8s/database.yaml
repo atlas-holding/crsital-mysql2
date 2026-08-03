@@ -34,7 +34,7 @@ spec:
     spec:
       containers:
         - name: crsital-mysql2
-          image: harbor.harbor.svc.cluster.local/dxp/crsital-mysql2:latest
+          image: harbor.harbor.svc.cluster.local/dxp/crsital-mysql2:9998ca4
           imagePullPolicy: Always
           ports:
             - containerPort: 3306
